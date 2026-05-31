@@ -1,0 +1,6 @@
+{
+  "name": "Storyboard Prompt Generator",
+  "description": "An automated system to convert voice-over scripts, character profiles, checklists, and screenplays into Hollywood-grade visual prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
